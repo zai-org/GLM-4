@@ -136,7 +136,7 @@ Due to its smaller model capacity, GLM-4-9B-0414 has not undergone the same agen
 
 \* Models are natively trained with a 32K context. For requests where the total input + output length might exceed 32K tokens, we recommend activating YaRN for better extrapolation performance. See the [Model and Prompt Implementation](#model-and-prompt-implementation) section for details.
 
-Below are the GLM-4 series models released on June 5, 2024. Details can be found [here](README_240605.md).
+Below are the GLM-4 series models released on June 5, 2024. Details can be found [here](README_20240605.md).
 
 |             Model             |   Type    | Seq Length* |                                                                                                      Download                                                                                                       |
 |:-----------------------------:|:---------:|:----------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
