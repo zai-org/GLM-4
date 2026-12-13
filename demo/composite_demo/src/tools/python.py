@@ -12,7 +12,7 @@ from .interface import ToolObservation
 
 
 ANSI_ESCAPE = re.compile(r"(\x9B|\x1B\[|\u001b\[)[0-?]*[ -/]*[@-~]")
-CODE = re.compile(r"```([^\n]*)\n(.*?)```")
+CODE = re.compile(r"```([^\n]*)\n(.*?)```", re.DOTALL)
 
 
 class CodeKernel:
@@ -150,7 +150,7 @@ def clean_ansi_codes(input_string):
 
 
 def extract_code(text: str) -> str:
-    matches = CODE.findall(text, re.DOTALL)
+    matches = CODE.findall(text)
     return matches[-1][1]
 
 
